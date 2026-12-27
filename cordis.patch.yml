@@ -1,0 +1,3 @@
+- insert:
+    - id: ece-research-reader
+      name: '@local/ece-research-reader'
